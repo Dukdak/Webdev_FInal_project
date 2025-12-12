@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Virtual Gallery</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section id="intro">
+  <h1>Virtual Gallery</h1>
+  <button id="scroll-btn">Enter Gallery</button>
+</section>
+
+<section id="PassionProject">
+  <h1> What is art?</h1>
+  <div id="content">
+    <p id="summary">Wikipedia defines art as "a diverse range of cultural activity centered around works utilizing creative or imaginative talents, which are expected to evoke a worthwhile experiences" which isn't the worst description but it doesn't fully capture the entirety of art. Art is simply just too difficult to box into one definiton so I made this gallery to let you experience it in your own way to </p>
+    <figure>
+    <img id="artwork" src="https://cdn.shopify.com/s/files/1/0047/4231/6066/files/mona_liza_800x.jpg" alt="marble statue">
+    <figcaption>The Mona Lisa, Leonardo da Vinci, c. 1503</figcaption>
+    </figure>
+  </div>  
+</section>
+
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div id="filter-section">
+    <div class="filter-row">
+      <div class="filter-group">
+        <label>Search Title:</label>
+        <input type="text" id="title-search" placeholder="e.g., Starry Night">
+      </div>
+      <div class="filter-group">
+        <label>Search Artist:</label>
+        <input type="text" id="artist-search" placeholder="e.g., Van Gogh">
+      </div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-group expanded">
+        <label>Collection:</label>
+        <select id="museum-filter">
+          <option value="all">All Museums</option>
+          <option value="aic">Art Institute of Chicago</option>
+          <option value="met">Metropolitan Museum</option>
+          <option value="cma">Cleveland Museum</option>
+        </select>
+      </div>
+    </div>
+    <div class="filter-actions">
+      <button id="apply-filters">Apply Filters</button>
+      <button id="clear-filters">Clear All</button>
+    </div>
+  </div>
+  <div id="art-row"></div>
+</section>
+
+<div id="popup-bg">
+  <div id="popup">
+    <span id="close-popup">&times;</span>
+    <img id="popup-img">
+    <h2 id="popup-title"></h2>
+    <p id="popup-details"></p>
+  </div>
+</div>
+
+<div id="info">
+  <p><b>About:</b> This gallery merges paintings from multiple museum APIs.</p>
+  <p><b>Sources:</b> AIC API, MET Museum API, Cleveland Museum of Art API</p>
+</div>
+
+<footer>
+  <p>CREATED FOR FALL WEB DEVELOPMENT 2025</p>
+  <p>TENZIN DUKDAK</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
